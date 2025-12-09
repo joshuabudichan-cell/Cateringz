@@ -1,0 +1,293 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffeed17c;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+  list-style: none;
+  box-sizing: border-box;
+  line-height: 25px;
+  font-family: "Gantari", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+
+main {
+  flex: 1;
+}
+
+.filter {
+  background-color: rgb(0, 0, 0);
+  opacity: 0.75;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+}
+
+.logo {
+  top: -35px; 
+  left: -31px; 
+  width: 12.5%; 
+  height: 185px; 
+  position: absolute;
+}
+
+.navbar {
+  background-color: #9D6F4D;
+  font-size: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  min-height: 105px;
+}
+
+.home {
+  color: white;
+  padding: 8px 8px;
+  border-radius: 40px;
+  transition: background-color 0.25s, color 0.25s;
+}
+.products {
+  color: white;
+  padding: 8px 8px;
+  border: none;
+  border-radius: 40px;
+  transition: background-color 0.25s, color 0.25s;
+}
+.testimonial {
+  color: white;
+  padding: 8px 8px;
+  background-color: rgb(209, 128, 8);
+  border-radius: 40px;
+  transition: background-color 0.25s, color 0.25s;
+}
+.register {
+  color: white;
+  padding: 8px 8px;
+
+}
+
+.navbar-menu {
+  top: 25px;
+  width: 100%;
+  left: 330px;
+  position: absolute;
+  display: flex;
+  align-items: right;
+  justify-content: flex-end;
+  padding: 5px 420px;
+}
+
+.navbar-menu .navbar-item {
+  margin-right: 20px; /* Adjust spacing between items */
+  margin-left: 30px;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.home:hover, .products:hover, .testimonial:hover, .register:hover {
+  border: none;
+  background-color: rgba(255, 255, 255, 0.6);
+  color: rgb(255, 255, 255);
+  border-radius: 40px;
+}
+
+.choose {
+  padding: 20px 0px;
+}
+
+.choose2 {
+  padding: 40px 0px;
+  margin-top: -50px;
+}
+
+.choose h1 {
+  margin-left: 80px;
+  padding: 10px 0;
+  font-weight: 700;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 35px;
+}
+
+.choose p {
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+  text-align: center;
+  margin-left: 80px;
+}
+
+.benefits-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px; 
+  margin-top: 30px;
+}
+
+.ben1, .ben2, .ben3, .ben5 {
+  width: 28%;
+  height: 275px;
+  padding: 20px 50px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 15px;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+}
+
+.ben1 img, .ben2 img, .ben3 img {
+  width: 25%;
+  height: 90px;
+  border-radius: 50%;
+  margin-left: 130px;
+}
+
+.thumbnail1{
+  width: 25%;
+    height: 90px;
+    border-radius: 50%;
+    margin-left: 130px;
+    
+    background-color: black;
+    background-image: url(Assets/Harrisonburg\,\ VA\ Anniversary\ Session\ _\ Brooklyn\ &\ Matt.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.thumbnail2{
+  width: 25%;
+    height: 90px;
+    border-radius: 50%;
+    margin-left: 130px;
+    
+    background-color: black;
+    background-image: url(Assets/download\ \(4\).jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.thumbnail3{
+  width: 25%;
+    height: 90px;
+    border-radius: 50%;
+    margin-left: 130px;
+    
+    background-color: black;
+    background-image: url(Assets/Brand\ Photo\ Client\ Feature\ _\ Brandt\ Creative\ Co.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.thumbnail4{
+  width: 25%;
+    height: 90px;
+    border-radius: 50%;
+    margin-left: 130px;
+    
+    background-color: black;
+    background-image: url(Assets/Watson_Amelia.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.thumbnail5{
+  width: 25%;
+    height: 90px;
+    border-radius: 50%;
+    margin-left: 130px;
+
+    background-color: black;
+    background-image: url(Assets/AS_MR-BEAST_COMP.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.thumbnail6{
+  width: 25%;
+    height: 90px;
+    border-radius: 50%;
+    margin-left: 130px;
+
+    background-color: black;
+    background-image: url(Assets/Eka-Gustiwana_cover.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.ben1 h2 {
+  font-weight: 700;
+  font-size: 25px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.ben2 h2 {
+  font-weight: 700;
+  font-size: 25px;
+  text-align: center;
+  margin-top: 1ch;
+}
+
+.ben3 h2 {
+  font-weight: 700;
+  font-size: 25px;
+  text-align: center;
+  margin-top: 1ch;
+}
+
+.ben5 h2{
+  font-weight: 700;
+  font-size: 25px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.ben1 p, .ben2 p, .ben3 p, .ben5 p{
+  text-align: center;
+  margin-top: 15px;
+  font-size: 18px;
+  margin-left: 0px;
+}
+
+
+
+
+
+
+
+
+.footer {
+  background-color: #9D6F4D;
+  padding: 12px;
+  text-align: center;
+}
+
+.footer p {
+  color: white;
+  font-size: 15px;
+  margin-top: -2px;
+  margin-bottom: 10px;
+}
+
+.SocialMedia img {
+  height: 30px;
+  width: 30px; 
+  margin: 0 5px;
+}
